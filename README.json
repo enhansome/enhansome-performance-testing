@@ -36,11 +36,11 @@
             "id": 54400687,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T15:02:56Z",
-            "open_issues": 776,
+            "last_commit": "2026-11-30T15:02:52Z",
+            "open_issues": 772,
             "owner": "grafana",
             "repo": "k6",
-            "stars": 32434,
+            "stars": 32449,
             "topics": [
               "es6",
               "go",
@@ -68,10 +68,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-01T03:02:36Z",
-            "open_issues": 85,
+            "open_issues": 86,
             "owner": "sharkdp",
             "repo": "hyperfine",
-            "stars": 29408,
+            "stars": 29418,
             "topics": [
               "benchmark",
               "cli",
@@ -96,10 +96,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-27T22:17:19Z",
-            "open_issues": 18,
+            "open_issues": 23,
             "owner": "locustio",
             "repo": "locust",
-            "stars": 28314,
+            "stars": 28319,
             "topics": [
               "benchmarking",
               "http",
@@ -132,7 +132,7 @@
             "open_issues": 126,
             "owner": "tsenart",
             "repo": "vegeta",
-            "stars": 25260,
+            "stars": 25262,
             "topics": [
               "benchmarking",
               "go",
@@ -158,7 +158,7 @@
             "open_issues": 194,
             "owner": "rakyll",
             "repo": "hey",
-            "stars": 20816,
+            "stars": 20817,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:03.734Z"
@@ -179,7 +179,7 @@
             "open_issues": 60,
             "owner": "hatoo",
             "repo": "oha",
-            "stars": 10765,
+            "stars": 10774,
             "topics": [
               "benchmark",
               "cli",
@@ -210,7 +210,7 @@
             "open_issues": 268,
             "owner": "esnet",
             "repo": "iperf",
-            "stars": 8910,
+            "stars": 8921,
             "topics": [
               "iperf3"
             ]
@@ -230,7 +230,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-16T18:31:12Z",
-            "open_issues": 57,
+            "open_issues": 59,
             "owner": "mcollina",
             "repo": "autocannon",
             "stars": 8546,
@@ -250,7 +250,7 @@
             "id": 392596825,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-23T10:02:55Z",
+            "last_commit": "2026-11-30T10:01:01Z",
             "open_issues": 26,
             "owner": "getanteon",
             "repo": "anteon",
@@ -362,7 +362,7 @@
             "open_issues": 106,
             "owner": "giltene",
             "repo": "wrk2",
-            "stars": 4643,
+            "stars": 4644,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:03.734Z"
@@ -414,7 +414,7 @@
             "open_issues": 25,
             "owner": "nakabonne",
             "repo": "ali",
-            "stars": 3938,
+            "stars": 3937,
             "topics": [
               "benchmarking",
               "go",
@@ -476,7 +476,7 @@
             "open_issues": 98,
             "owner": "yandex",
             "repo": "yandex-tank",
-            "stars": 2596,
+            "stars": 2597,
             "topics": [
               "framework",
               "load-testing",
@@ -531,7 +531,7 @@
             "open_issues": 3,
             "owner": "shekyan",
             "repo": "slowhttptest",
-            "stars": 1659,
+            "stars": 1660,
             "topics": [
               "performance-metrics",
               "security-scanner",
@@ -624,7 +624,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:15:03.570Z",
+    "last_updated": "2026-11-30T20:13:41.127Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome performance testing resources",
