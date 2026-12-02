@@ -19,7 +19,7 @@
             "open_issues": 202,
             "owner": "wg",
             "repo": "wrk",
-            "stars": 40427,
+            "stars": 40430,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:03.734Z"
@@ -36,11 +36,11 @@
             "id": 54400687,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T15:02:52Z",
-            "open_issues": 772,
+            "last_commit": "2026-12-01T00:01:44Z",
+            "open_issues": 775,
             "owner": "grafana",
             "repo": "k6",
-            "stars": 32449,
+            "stars": 32457,
             "topics": [
               "es6",
               "go",
@@ -71,7 +71,7 @@
             "open_issues": 86,
             "owner": "sharkdp",
             "repo": "hyperfine",
-            "stars": 29418,
+            "stars": 29423,
             "topics": [
               "benchmark",
               "cli",
@@ -96,10 +96,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-27T22:17:19Z",
-            "open_issues": 23,
+            "open_issues": 20,
             "owner": "locustio",
             "repo": "locust",
-            "stars": 28319,
+            "stars": 28323,
             "topics": [
               "benchmarking",
               "http",
@@ -158,7 +158,7 @@
             "open_issues": 194,
             "owner": "rakyll",
             "repo": "hey",
-            "stars": 20817,
+            "stars": 20816,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:03.734Z"
@@ -179,7 +179,7 @@
             "open_issues": 60,
             "owner": "hatoo",
             "repo": "oha",
-            "stars": 10774,
+            "stars": 10782,
             "topics": [
               "benchmark",
               "cli",
@@ -207,10 +207,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-25T19:14:43Z",
-            "open_issues": 268,
+            "open_issues": 269,
             "owner": "esnet",
             "repo": "iperf",
-            "stars": 8921,
+            "stars": 8922,
             "topics": [
               "iperf3"
             ]
@@ -230,10 +230,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-16T18:31:12Z",
-            "open_issues": 59,
+            "open_issues": 60,
             "owner": "mcollina",
             "repo": "autocannon",
-            "stars": 8546,
+            "stars": 8547,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:03.734Z"
@@ -254,7 +254,7 @@
             "open_issues": 26,
             "owner": "getanteon",
             "repo": "anteon",
-            "stars": 8511,
+            "stars": 8510,
             "topics": [
               "ddosify",
               "docker",
@@ -283,11 +283,11 @@
             "id": 1826128,
             "language": "Scala",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T10:49:14Z",
+            "last_commit": "2026-12-01T20:49:45Z",
             "open_issues": 15,
             "owner": "gatling",
             "repo": "gatling",
-            "stars": 6968,
+            "stars": 6971,
             "topics": [
               "automation",
               "cicd",
@@ -624,7 +624,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T20:13:41.127Z",
+    "last_updated": "2026-12-02T04:26:54.802Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome performance testing resources",
@@ -633,7 +633,7 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2024-01-09T16:16:53Z",
-      "open_issues": 4,
+      "open_issues": 5,
       "owner": "andriisoldatenko",
       "repo": "awesome-performance-testing",
       "stars": 199,
