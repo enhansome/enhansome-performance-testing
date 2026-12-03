@@ -19,7 +19,7 @@
             "open_issues": 202,
             "owner": "wg",
             "repo": "wrk",
-            "stars": 40430,
+            "stars": 40427,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:03.734Z"
@@ -37,10 +37,10 @@
             "language": "Go",
             "license": "AGPL-3.0",
             "last_commit": "2026-12-01T00:01:44Z",
-            "open_issues": 775,
+            "open_issues": 780,
             "owner": "grafana",
             "repo": "k6",
-            "stars": 32457,
+            "stars": 32464,
             "topics": [
               "es6",
               "go",
@@ -71,7 +71,7 @@
             "open_issues": 86,
             "owner": "sharkdp",
             "repo": "hyperfine",
-            "stars": 29423,
+            "stars": 29445,
             "topics": [
               "benchmark",
               "cli",
@@ -95,11 +95,11 @@
             "id": 1377867,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T22:17:19Z",
-            "open_issues": 20,
+            "last_commit": "2026-12-03T07:44:16Z",
+            "open_issues": 18,
             "owner": "locustio",
             "repo": "locust",
-            "stars": 28323,
+            "stars": 28326,
             "topics": [
               "benchmarking",
               "http",
@@ -132,7 +132,7 @@
             "open_issues": 126,
             "owner": "tsenart",
             "repo": "vegeta",
-            "stars": 25262,
+            "stars": 25263,
             "topics": [
               "benchmarking",
               "go",
@@ -158,7 +158,7 @@
             "open_issues": 194,
             "owner": "rakyll",
             "repo": "hey",
-            "stars": 20816,
+            "stars": 20818,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:03.734Z"
@@ -175,11 +175,11 @@
             "id": 244377430,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-18T05:45:15Z",
-            "open_issues": 60,
+            "last_commit": "2026-12-03T06:33:03Z",
+            "open_issues": 61,
             "owner": "hatoo",
             "repo": "oha",
-            "stars": 10782,
+            "stars": 10798,
             "topics": [
               "benchmark",
               "cli",
@@ -206,11 +206,11 @@
             "id": 17183871,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-25T19:14:43Z",
-            "open_issues": 269,
+            "last_commit": "2026-12-02T23:51:42Z",
+            "open_issues": 267,
             "owner": "esnet",
             "repo": "iperf",
-            "stars": 8922,
+            "stars": 8927,
             "topics": [
               "iperf3"
             ]
@@ -283,11 +283,11 @@
             "id": 1826128,
             "language": "Scala",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T20:49:45Z",
+            "last_commit": "2026-12-02T11:59:16Z",
             "open_issues": 15,
             "owner": "gatling",
             "repo": "gatling",
-            "stars": 6971,
+            "stars": 6972,
             "topics": [
               "automation",
               "cicd",
@@ -328,7 +328,7 @@
             "open_issues": 31,
             "owner": "codesenberg",
             "repo": "bombardier",
-            "stars": 6859,
+            "stars": 6860,
             "topics": [
               "benchmarking",
               "bombardier",
@@ -624,7 +624,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:26:54.802Z",
+    "last_updated": "2026-12-03T09:01:24.521Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome performance testing resources",
